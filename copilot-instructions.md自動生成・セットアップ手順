@@ -1,4 +1,4 @@
-# `copilot-instructions.md` 自動生成・セットアップ手順
+# copilot-instructions.md 自動生成・セットアップ手順
 
 リポジトリ構成やフレームワーク、サブプロジェクト間の依存関係をAI（GitHub Copilot）自身に解析させ、`.github/copilot-instructions.md` を完成させるための手順書です。
 
